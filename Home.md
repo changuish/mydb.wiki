@@ -1,4 +1,5 @@
 使用方法：
+
 PageCut pageCut = new PageCut();
 pageCut.setCurPage(curPage);
 pageCut.setRowPerPage(rowPerPage);
@@ -9,7 +10,8 @@ pageCut.setResultCol(col);
 
 ------------------
 BaseFacade方法介绍：
-	/**
+	
+/**
 	 * 主键查询,返回查询结果收条记录
 	 * @param objClass 实体类
 	 * @param condition 查询条件 field1=? and field2=?
